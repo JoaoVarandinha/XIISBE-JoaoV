@@ -63,6 +63,7 @@ public class Activity {
         setEndTime(activityDto.getEndTime());
         setRoom(activityDto.getRoom());
         setModerator(activityDto.getModerator());
+        setSpeakers(activityDto.getSpeakers());
         setDescriptionEn(activityDto.getDescriptionEn());
         setDescriptionPt(activityDto.getDescriptionPt());
 
